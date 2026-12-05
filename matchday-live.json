@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T04:22:13.750Z",
+  "generatedAt": "2026-12-05T13:33:17.281Z",
   "match": {
     "bfvUrl": "https://www.bfv.de/ergebnisse/spiel/-/031BSI7K78000000VS5489BUVUR5FS5A",
     "competition": "Meisterschaften",
@@ -18,7 +18,7 @@
       "note": "BFV",
       "plainText": "",
       "specialResult": false,
-      "status": "scheduled",
+      "status": "",
       "text": ""
     },
     "start": "2027-03-14T13:15:00.000Z",
