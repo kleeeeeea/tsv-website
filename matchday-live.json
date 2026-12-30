@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-30T06:14:00.481Z",
+  "generatedAt": "2026-12-30T14:27:03.588Z",
   "match": {
-    "bfvUrl": "https://www.bfv.de/ergebnisse/spiel/-/031BSI7K78000000VS5489BUVUR5FS5A",
+    "bfvUrl": "https://www.bfv.de/ergebnisse/spiel/-/031BSI7KLS000000VS5489BUVUR5FS5A",
     "competition": "Meisterschaften",
-    "fixtureText": "SV Donaumünster-Erlingshofen vs. TSV Hainsfarth",
-    "isHome": false,
+    "fixtureText": "TSV Hainsfarth vs. FSV Buchdorf",
+    "isHome": true,
     "league": "KL Nord",
-    "location": "SV Donaumünster-Erlingshofen HF,Birkschwaige,86660 Tapfheim",
-    "opponent": "SV Donaumünster-Erlingshofen",
+    "location": "Burschelstadion,Am Burschel,86744 Hainsfarth",
+    "opponent": "FSV Buchdorf",
     "result": {
       "available": false,
       "fontId": "",
@@ -21,7 +21,7 @@
       "status": "scheduled",
       "text": ""
     },
-    "start": "2027-03-14T13:15:00.000Z",
-    "uid": "031BSI7K78000000VS5489BUVUR5FS5A"
+    "start": "2027-03-07T13:00:00.000Z",
+    "uid": "031BSI7KLS000000VS5489BUVUR5FS5A"
   }
 }
